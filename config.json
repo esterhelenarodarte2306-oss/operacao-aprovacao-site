@@ -169,7 +169,7 @@
         "rotulo": "Prova objetiva",
         "eu": "Parei na prova objetiva",
         "r": [
-          "A prova é a primeira peneira, e dá pra virar esse jogo com método 💪"
+          "Prova se vence com método 💪"
         ]
       },
       {
@@ -178,7 +178,7 @@
         "rotulo": "TAF",
         "eu": "Parei no TAF",
         "r": [
-          "TAF se treina. Com um plano certo, dá pra voltar bem mais forte 💪"
+          "TAF se treina. Dá pra voltar mais forte 💪"
         ]
       },
       {
@@ -187,7 +187,7 @@
         "rotulo": "Exames de saúde",
         "eu": "Parei nos exames de saúde",
         "r": [
-          "Chegar até os exames já mostra que você tem preparo. Dá pra voltar com tudo 💪"
+          "Você chegou longe. Dá pra voltar com tudo 💪"
         ]
       },
       {
@@ -196,8 +196,7 @@
         "rotulo": "Psicológico",
         "eu": "Parei no psicológico",
         "r": [
-          "Isso acontece com muita gente: o psicológico reprova até 7 em cada 10 candidatos da PM 😬",
-          "E é justamente a especialidade do Alex."
+          "O psicológico reprova até 7 em cada 10 😬 É a especialidade do Alex."
         ]
       },
       {
@@ -206,7 +205,7 @@
         "rotulo": "Investigação social",
         "eu": "Parei na investigação social",
         "r": [
-          "Você chegou muito perto da farda. Dá pra voltar com tudo 💪"
+          "Você chegou muito perto da farda 💪"
         ]
       },
       {
@@ -215,20 +214,36 @@
         "rotulo": "Ainda não prestei",
         "eu": "Ainda não prestei",
         "r": [
-          "Então você está no melhor momento: dá pra se preparar pra todas as etapas desde já 💪"
+          "Melhor momento pra começar do jeito certo 💪"
         ]
       }
     ],
-    "chatAlerta": "Um alerta: o psicológico reprova até 7 em cada 10 candidatos da PM, e quase ninguém treina pra ele 😬",
     "chatFecho": [
-      "Separei um prêmio pra você 🎁 Ele tá trancado num cofre, no fim da missão. Bora?"
+      "Seu prêmio 🎁 tá no fim da missão. Bora?"
     ],
     "progressoProxima": "🎁 PRÓXIMA FASE: PRÊMIO",
     "progressoAgora": "🎁 SEU PRÊMIO ESTÁ AQUI",
     "chatEnquete": "Antes de tudo, me conta: em qual etapa do concurso você parou?",
     "chatAlexRotulo": "QUEM VAI TE PREPARAR",
     "chatAlexCargo": "Mentor do Aprova PM",
-    "inicioPremio": "Tem um prêmio pra você"
+    "inicioPremio": "Tem um prêmio pra você",
+    "chatAlexSelos": [
+      {
+        "g": "12 anos",
+        "p": "de Polícia Militar",
+        "i": "escudo"
+      },
+      {
+        "g": "Psicólogo",
+        "p": "e neurociência",
+        "i": "mente"
+      },
+      {
+        "g": "Já aplicou",
+        "p": "o psicológico da PM",
+        "i": "teste"
+      }
+    ]
   },
   "alex": {
     "nome": "Alex Faria",
