@@ -17,9 +17,9 @@
   "textos": {
     "inicioRotulo": "OPERAÇÃO APROVAÇÃO · ACESSO",
     "inicioTitulo": "Acesse aqui para ganhar o seu prêmio.",
-    "inicioBotao": "POSICIONE SUA DIGITAL",
+    "inicioBotao": "TOQUE NA DIGITAL",
     "inicioSemSom": "Entrar sem som",
-    "inicioNota": "Aumente o volume. Leva menos de 1 minuto.",
+    "inicioNota": "Aumente o volume. Leva uns 3 minutos.",
     "rotuloIntro": "FORMATURAS PMESP · ALUNOS APROVA PM",
     "frasesMosaico": [
       {
@@ -122,22 +122,16 @@
     "hallFormando": "Formando PMESP",
     "hallVoce": "VOCÊ",
     "hallVaga": "SUA VAGA ESTÁ RESERVADA",
-    "progressoFalta": "faltam {n} para o seu prêmio",
+    "progressoFalta": "🎁 PRÊMIO EM {n} FASES",
     "deslizar": "DESLIZE PARA ABRIR O COFRE ›››",
     "hallToque": "ABRIR O COFRE ›",
     "chatContexto": [
       "Oi! Aqui é da equipe do Alex Faria 👋",
-      "Sabia que o psicológico reprova até 7 em cada 10 candidatos da PM? 😬",
-      "O Alex é psicólogo, foi PM por 12 anos e já aplicou esses testes.",
-      "Separei um prêmio pra você 🎁 Antes, conheça ele 👇"
+      "Antes de tudo, me conta: em qual etapa do concurso você parou?"
     ],
     "chatContextoBotao": "Quero conhecer",
     "alexSeguir": "Ver quem já passou ›",
     "chatSugestoes": [
-      {
-        "p": "Como assim 7 em 10? 😳",
-        "r": "É a etapa que mais elimina. Muita gente passa na prova e no TAF e cai no psicológico."
-      },
       {
         "p": "Quem é o Alex?",
         "r": "Psicólogo e ex-PM. Ele sabe exatamente o que os testes avaliam. Já te mostro 👇"
@@ -168,7 +162,72 @@
       "revelacao": "Valide o seu prêmio",
       "whatsapp": "Toque em Validar meu prêmio"
     },
-    "objetivoExplorar": "Toque no VOCÊ · amplie e abra as fotos"
+    "objetivoExplorar": "Toque no VOCÊ · amplie e abra as fotos",
+    "chatEtapas": [
+      {
+        "id": "prova",
+        "n": "1",
+        "rotulo": "Prova objetiva",
+        "eu": "Parei na prova objetiva",
+        "r": [
+          "A prova é a primeira peneira, e dá pra virar esse jogo com método 💪"
+        ]
+      },
+      {
+        "id": "taf",
+        "n": "2",
+        "rotulo": "TAF",
+        "eu": "Parei no TAF",
+        "r": [
+          "TAF se treina. Com um plano certo, dá pra voltar bem mais forte 💪"
+        ]
+      },
+      {
+        "id": "saude",
+        "n": "3",
+        "rotulo": "Exames de saúde",
+        "eu": "Parei nos exames de saúde",
+        "r": [
+          "Chegar até os exames já mostra que você tem preparo. Dá pra voltar com tudo 💪"
+        ]
+      },
+      {
+        "id": "psicologico",
+        "n": "4",
+        "rotulo": "Psicológico",
+        "eu": "Parei no psicológico",
+        "r": [
+          "Isso acontece com muita gente: o psicológico reprova até 7 em cada 10 candidatos da PM 😬",
+          "E é justamente a especialidade do Alex."
+        ]
+      },
+      {
+        "id": "social",
+        "n": "5",
+        "rotulo": "Investigação social",
+        "eu": "Parei na investigação social",
+        "r": [
+          "Você chegou muito perto da farda. Dá pra voltar com tudo 💪"
+        ]
+      },
+      {
+        "id": "nunca",
+        "n": "",
+        "rotulo": "Ainda não prestei",
+        "eu": "Ainda não prestei",
+        "r": [
+          "Então você está no melhor momento: dá pra se preparar pra todas as etapas desde já 💪"
+        ]
+      }
+    ],
+    "chatAlerta": "Um alerta: o psicológico reprova até 7 em cada 10 candidatos da PM, e quase ninguém treina pra ele 😬",
+    "chatFecho": [
+      "Esse é o Alex 👆 Psicólogo, foi PM por 12 anos e já aplicou esses testes.",
+      "Separei um prêmio pra você 🎁 Antes, conheça ele 👇"
+    ],
+    "progressoProxima": "🎁 PRÓXIMA FASE: PRÊMIO",
+    "progressoAgora": "🎁 SEU PRÊMIO ESTÁ AQUI",
+    "chatFechoFoto": "media/intro/i02.webp"
   },
   "alex": {
     "nome": "Alex Faria",
