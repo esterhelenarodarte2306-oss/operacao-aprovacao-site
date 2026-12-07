@@ -134,10 +134,6 @@
       {
         "p": "Qual é o prêmio? 👀",
         "r": "Surpresa 😏 Tá guardado num cofre. Você abre lá no fim."
-      },
-      {
-        "p": "Quanto tempo leva?",
-        "r": "Uns 3 minutinhos ⏱ E o prêmio é seu no final."
       }
     ],
     "chatSugestoesFim": [
@@ -169,7 +165,7 @@
         "rotulo": "Prova objetiva",
         "eu": "Parei na prova objetiva",
         "r": [
-          "Prova se vence com método 💪"
+          "Prova se vence com método. Mas a etapa que mais reprova vem depois 👀"
         ]
       },
       {
@@ -178,7 +174,7 @@
         "rotulo": "TAF",
         "eu": "Parei no TAF",
         "r": [
-          "TAF se treina. Dá pra voltar mais forte 💪"
+          "TAF se treina. Mas a etapa que mais reprova não é ele 👀"
         ]
       },
       {
@@ -187,7 +183,7 @@
         "rotulo": "Exames de saúde",
         "eu": "Parei nos exames de saúde",
         "r": [
-          "Você chegou longe. Dá pra voltar com tudo 💪"
+          "Você chegou longe. Mas a etapa que mais reprova ainda vem 👀"
         ]
       },
       {
@@ -196,7 +192,7 @@
         "rotulo": "Psicológico",
         "eu": "Parei no psicológico",
         "r": [
-          "O psicológico reprova até 7 em cada 10 😬 É a especialidade do Alex."
+          "Então você já sentiu na pele: é a etapa que mais reprova na PM 😬"
         ]
       },
       {
@@ -205,7 +201,7 @@
         "rotulo": "Investigação social",
         "eu": "Parei na investigação social",
         "r": [
-          "Você chegou muito perto da farda 💪"
+          "Você chegou muito perto. E sabe qual etapa mais reprova? 👀"
         ]
       },
       {
@@ -214,12 +210,12 @@
         "rotulo": "Ainda não prestei",
         "eu": "Ainda não prestei",
         "r": [
-          "Melhor momento pra começar do jeito certo 💪"
+          "Então dá tempo de não cair na etapa que mais reprova 👀"
         ]
       }
     ],
     "chatFecho": [
-      "Seu prêmio 🎁 tá no fim da missão. Bora?"
+      "Preparei uma missão de 3 min ⏱ Você vê como os aprovados passaram por ela. E no fim tem um prêmio 🎁"
     ],
     "progressoProxima": "🎁 PRÓXIMA FASE: PRÊMIO",
     "progressoAgora": "🎁 SEU PRÊMIO ESTÁ AQUI",
