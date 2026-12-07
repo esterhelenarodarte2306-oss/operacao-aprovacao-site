@@ -15,8 +15,8 @@
     "manifesto": "media/manifest.json"
   },
   "textos": {
-    "inicioRotulo": "OPERAÇÃO APROVAÇÃO · ACESSO",
-    "inicioTitulo": "Acesse aqui para ganhar o seu prêmio.",
+    "inicioRotulo": "OPERAÇÃO APROVAÇÃO",
+    "inicioTitulo": "A farda ainda pode ser sua.",
     "inicioBotao": "TOQUE NA DIGITAL",
     "inicioSemSom": "Entrar sem som",
     "inicioNota": "Aumente o volume. Leva uns 3 minutos.",
@@ -126,19 +126,18 @@
     "deslizar": "DESLIZE PARA ABRIR O COFRE ›››",
     "hallToque": "ABRIR O COFRE ›",
     "chatContexto": [
-      "Oi! Aqui é da equipe do Alex Faria 👋",
-      "Antes de tudo, me conta: em qual etapa do concurso você parou?"
+      "Oi! Aqui é da equipe do Alex Faria 👋"
     ],
-    "chatContextoBotao": "Quero conhecer",
+    "chatContextoBotao": "Começar a missão",
     "alexSeguir": "Ver quem já passou ›",
     "chatSugestoes": [
       {
-        "p": "Quem é o Alex?",
-        "r": "Psicólogo e ex-PM. Ele sabe exatamente o que os testes avaliam. Já te mostro 👇"
+        "p": "Qual é o prêmio? 👀",
+        "r": "Surpresa 😏 Tá guardado num cofre. Você abre lá no fim."
       },
       {
-        "p": "Qual é o prêmio? 👀",
-        "r": "Surpresa 😏 Tá guardado num cofre. Você abre lá na frente."
+        "p": "Quanto tempo leva?",
+        "r": "Uns 3 minutinhos ⏱ E o prêmio é seu no final."
       }
     ],
     "chatSugestoesFim": [
@@ -222,12 +221,14 @@
     ],
     "chatAlerta": "Um alerta: o psicológico reprova até 7 em cada 10 candidatos da PM, e quase ninguém treina pra ele 😬",
     "chatFecho": [
-      "Esse é o Alex 👆 Psicólogo, foi PM por 12 anos e já aplicou esses testes.",
-      "Separei um prêmio pra você 🎁 Antes, conheça ele 👇"
+      "Separei um prêmio pra você 🎁 Ele tá trancado num cofre, no fim da missão. Bora?"
     ],
     "progressoProxima": "🎁 PRÓXIMA FASE: PRÊMIO",
     "progressoAgora": "🎁 SEU PRÊMIO ESTÁ AQUI",
-    "chatFechoFoto": "media/intro/i02.webp"
+    "chatEnquete": "Antes de tudo, me conta: em qual etapa do concurso você parou?",
+    "chatAlexRotulo": "QUEM VAI TE PREPARAR",
+    "chatAlexCargo": "Mentor do Aprova PM",
+    "inicioPremio": "Tem um prêmio pra você"
   },
   "alex": {
     "nome": "Alex Faria",
