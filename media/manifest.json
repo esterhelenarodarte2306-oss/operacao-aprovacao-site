@@ -4,32 +4,32 @@
   {
    "src": "media/intro/hero.webp",
    "tipo": "foto",
-   "pos": "50% 40%"
+   "pos": "50% 20%"
   },
   {
    "src": "media/intro/i01.webp",
    "tipo": "foto",
-   "pos": "50% 40%"
+   "pos": "50% 17%"
   },
   {
    "src": "media/intro/i02.webp",
    "tipo": "foto",
-   "pos": "50% 40%"
+   "pos": "50% 27%"
   },
   {
    "src": "media/intro/i03.webp",
    "tipo": "foto",
-   "pos": "50% 40%"
+   "pos": "50% 20%"
   },
   {
    "src": "media/intro/i04.webp",
    "tipo": "foto",
-   "pos": "50% 40%"
+   "pos": "50% 28%"
   },
   {
    "src": "media/intro/i05.webp",
    "tipo": "foto",
-   "pos": "50% 40%"
+   "pos": "50% 15%"
   }
  ],
  "atlas": {
@@ -572,51 +572,51 @@
    ],
    "alex": [
     14.44,
-    5.38
+    11.62
    ],
    "jornada": [
-    20.42,
+    26.66,
     1.32
    ],
    "cofre": [
-    22.34,
+    28.58,
     2.37
    ],
    "desbloqueada": [
-    25.31,
+    31.55,
     1.48
    ],
    "validar": [
-    27.39,
+    33.63,
     3.62
    ],
    "nome": [
-    31.61,
-    2.77
+    37.85,
+    2.75
    ],
    "obs": [
-    34.98,
-    6.13
+    41.2,
+    7.84
    ],
    "obsPsico": [
-    41.71,
-    6.02
+    49.64,
+    7.7
    ],
    "teste": [
-    48.33,
+    57.94,
     3.66
    ],
    "concluida": [
-    52.59,
+    62.2,
     1.1
    ]
   },
   "marcas": {
    "alex": [
-    1.4,
-    2.78,
+    1.5,
     3.62,
-    5.16
+    4.54,
+    7.45
    ]
   }
  },
