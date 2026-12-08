@@ -165,7 +165,7 @@
         "rotulo": "Prova objetiva",
         "eu": "Parei na prova objetiva",
         "r": [
-          "Prova se vence com método. Mas a etapa que mais reprova vem depois 👀"
+          "Prova se vence com método. Mas quem mais reprova na PM é o psicológico 👀"
         ]
       },
       {
@@ -174,7 +174,7 @@
         "rotulo": "TAF",
         "eu": "Parei no TAF",
         "r": [
-          "TAF se treina. Mas a etapa que mais reprova não é ele 👀"
+          "TAF se treina. Mas a etapa que mais reprova na PM é o psicológico 👀"
         ]
       },
       {
@@ -183,7 +183,7 @@
         "rotulo": "Exames de saúde",
         "eu": "Parei nos exames de saúde",
         "r": [
-          "Você chegou longe. Mas a etapa que mais reprova ainda vem 👀"
+          "Você chegou longe. Mas a etapa que mais reprova na PM é o psicológico 👀"
         ]
       },
       {
@@ -196,21 +196,12 @@
         ]
       },
       {
-        "id": "social",
-        "n": "5",
-        "rotulo": "Investigação social",
-        "eu": "Parei na investigação social",
-        "r": [
-          "Você chegou muito perto. E sabe qual etapa mais reprova? 👀"
-        ]
-      },
-      {
         "id": "nunca",
         "n": "",
         "rotulo": "Ainda não prestei",
         "eu": "Ainda não prestei",
         "r": [
-          "Então dá tempo de não cair na etapa que mais reprova 👀"
+          "Então dá tempo de se preparar para a etapa que mais reprova: o psicológico 👀"
         ]
       }
     ],
