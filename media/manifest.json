@@ -532,7 +532,7 @@
   "media/galeria/g08.webp"
  ],
  "falasVideo": {
-  "src": "media/falas/falas.mp4",
+  "src": "media/falas/falas.mp4?n=31",
   "poster": "media/falas/fala1.webp"
  },
  "narrador": {
