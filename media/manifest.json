@@ -533,7 +533,8 @@
  ],
  "falasVideo": {
   "src": "media/falas/falas.mp4?n=31",
-  "poster": "media/falas/fala1.webp"
+  "poster": "media/falas/fala1.webp",
+  "audio": "media/falas/falas.m4a?n=1"
  },
  "narrador": {
   "src": "media/narrador.m4a",
