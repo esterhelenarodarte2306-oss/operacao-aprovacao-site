@@ -38,7 +38,12 @@
   "rows": 5,
   "tw": 144,
   "th": 180,
-  "n": 79
+  "n": 79,
+  "ocultas": [
+   72,
+   74,
+   76
+  ]
  },
  "centro": [
   "",
@@ -541,83 +546,83 @@
   "falas": {
    "entrada": [
     0.0,
-    1.01
+    1.14
    ],
    "liberado": [
-    1.61,
-    1.12
+    1.74,
+    1.21
    ],
    "sonho": [
-    3.33,
-    0.68
+    3.55,
+    1.0
    ],
    "luta": [
-    4.61,
-    0.66
+    5.15,
+    0.81
    ],
    "farda": [
-    5.87,
-    0.71
+    6.56,
+    0.85
    ],
    "frase": [
-    7.18,
-    2.91
+    8.01,
+    2.93
    ],
    "voce": [
-    10.69,
-    1.42
+    11.54,
+    1.75
    ],
    "depoimentos": [
-    12.71,
-    1.13
+    13.89,
+    1.62
    ],
    "alex": [
-    14.44,
-    7.53
+    16.11,
+    7.77
    ],
    "jornada": [
-    22.57,
-    1.32
+    24.48,
+    1.38
    ],
    "cofre": [
-    24.49,
-    2.4
+    26.46,
+    2.58
    ],
    "desbloqueada": [
-    27.49,
-    1.48
+    29.64,
+    1.47
    ],
    "validar": [
-    29.57,
-    3.62
+    31.71,
+    4.31
    ],
    "nome": [
-    33.79,
-    2.76
+    36.62,
+    3.57
    ],
    "obs": [
-    37.15,
-    5.22
+    40.79,
+    5.67
    ],
    "obsPsico": [
-    42.97,
-    5.22
+    47.06,
+    5.67
    ],
    "teste": [
-    48.79,
-    3.66
+    53.33,
+    4.81
    ],
    "concluida": [
-    53.05,
-    1.1
+    58.74,
+    1.33
    ]
   },
   "marcas": {
    "alex": [
-    1.16,
-    2.66,
-    3.56,
-    5.87
+    1.22,
+    2.94,
+    3.96,
+    6.35
    ]
   }
  },
@@ -702,5 +707,86 @@
   "media/mosaico/g/076.webp",
   "media/mosaico/g/077.webp",
   "media/mosaico/g/078.webp"
+ ],
+ "reais": [
+  "media/mosaico/r/074.webp",
+  "media/mosaico/r/001.webp",
+  "media/mosaico/r/002.webp",
+  "media/mosaico/r/003.webp",
+  "media/mosaico/r/004.webp",
+  "media/mosaico/r/005.webp",
+  "media/mosaico/r/006.webp",
+  "media/mosaico/r/007.webp",
+  "media/mosaico/r/008.webp",
+  "media/mosaico/r/009.webp",
+  "media/mosaico/r/010.webp",
+  "media/mosaico/r/011.webp",
+  "media/mosaico/r/012.webp",
+  "media/mosaico/r/013.webp",
+  "media/mosaico/r/014.webp",
+  "media/mosaico/r/015.webp",
+  "media/mosaico/r/016.webp",
+  "media/mosaico/r/017.webp",
+  "media/mosaico/r/018.webp",
+  "media/mosaico/r/019.webp",
+  "media/mosaico/r/020.webp",
+  "media/mosaico/r/021.webp",
+  "media/mosaico/r/022.webp",
+  "media/mosaico/r/023.webp",
+  "media/mosaico/r/024.webp",
+  "media/mosaico/r/025.webp",
+  "media/mosaico/r/026.webp",
+  "media/mosaico/r/027.webp",
+  "media/mosaico/r/028.webp",
+  "media/mosaico/r/029.webp",
+  "media/mosaico/r/030.webp",
+  "media/mosaico/r/031.webp",
+  "media/mosaico/r/032.webp",
+  "media/mosaico/r/033.webp",
+  "media/mosaico/r/034.webp",
+  "media/mosaico/r/035.webp",
+  "media/mosaico/r/036.webp",
+  "media/mosaico/r/037.webp",
+  "media/mosaico/r/038.webp",
+  "media/mosaico/r/039.webp",
+  "media/mosaico/r/040.webp",
+  "media/mosaico/r/041.webp",
+  "media/mosaico/r/042.webp",
+  "media/mosaico/r/043.webp",
+  "media/mosaico/r/044.webp",
+  "media/mosaico/r/045.webp",
+  "media/mosaico/r/046.webp",
+  "media/mosaico/r/047.webp",
+  "media/mosaico/r/048.webp",
+  "media/mosaico/r/049.webp",
+  "media/mosaico/r/050.webp",
+  "media/mosaico/r/051.webp",
+  "media/mosaico/r/052.webp",
+  "media/mosaico/r/053.webp",
+  "media/mosaico/r/054.webp",
+  "media/mosaico/r/055.webp",
+  "media/mosaico/r/056.webp",
+  "media/mosaico/r/057.webp",
+  "media/mosaico/r/058.webp",
+  "media/mosaico/r/059.webp",
+  "media/mosaico/r/060.webp",
+  "media/mosaico/r/061.webp",
+  "media/mosaico/r/062.webp",
+  "media/mosaico/r/063.webp",
+  "media/mosaico/r/064.webp",
+  "media/mosaico/r/065.webp",
+  "media/mosaico/r/066.webp",
+  "media/mosaico/r/067.webp",
+  "media/mosaico/r/068.webp",
+  "media/mosaico/r/069.webp",
+  "media/mosaico/r/070.webp",
+  "media/mosaico/r/071.webp",
+  "media/mosaico/r/072.webp",
+  "media/mosaico/r/073.webp",
+  "media/mosaico/r/074.webp",
+  "media/mosaico/r/075.webp",
+  "media/mosaico/r/076.webp",
+  "media/mosaico/r/077.webp",
+  "media/mosaico/r/078.webp"
  ]
 }
